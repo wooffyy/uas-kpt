@@ -1,0 +1,24 @@
+[project]
+name = "uas-kpt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "wooffyy", email = "wahfiuddin3173@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "psutil>=7.2.2",
+    "qdrant-client>=1.20.0",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+uas-kpt = "uas_kpt:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
